@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.bryzepost/bryze-post",
+  "title": "Bryze Post",
+  "description": "Shared mailbox for your AI assistants: messages, status and approvals across devices.",
+  "repository": {
+    "url": "https://github.com/joepvandrunen/bryze-post-mcp",
+    "source": "github"
+  },
+  "version": "1.0.1",
+  "websiteUrl": "https://bryzepost.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bryzepost.com/mcp"
+    }
+  ]
+}
